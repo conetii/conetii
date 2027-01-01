@@ -6,6 +6,8 @@ I like building things I can actually use. Lately that's mostly been my Arch Lin
 
 ## Selected projects
 
+[**Dotfiles**](https://github.com/conetii/dotfiles) is my Arch Linux desktop. Hyprland handles the windows, Quickshell runs the bar and the little island in the middle, and Matugen ties the colors to the wallpaper.
+
 | Project | About |
 | :--- | :--- |
 | [**TLS Scanner**](https://github.com/conetii/tls-scanner) | A CLI for exploring TLS and STARTTLS services, with DNS and network context. |
