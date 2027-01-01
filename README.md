@@ -2,16 +2,11 @@
 
 <p align="center">Linux, networking and the occasional rabbit hole.</p>
 
-I like building things I can actually use. Lately that's mostly been my Arch Linux desktop (Hyprland and Quickshell), along with tools for exploring networks and managing Linux systems.
+I like building things I can actually use, from desktop tools to network utilities and Linux automation.
 
-## Selected projects
+## My desktop
 
 [**Dotfiles**](https://github.com/conetii/dotfiles) is my Arch Linux desktop. Hyprland handles the windows, Quickshell runs the bar and the little island in the middle, and Matugen ties the colors to the wallpaper.
-
-| Project | About |
-| :--- | :--- |
-| [**TLS Scanner**](https://github.com/conetii/tls-scanner) | A CLI for exploring TLS and STARTTLS services, with DNS and network context. |
-| [**Ansible Security Demo**](https://github.com/conetii/ansible-security-demo) | A small VPS hardening playbook covering SSH, UFW and Fail2ban. |
 
 ## What I work with
 
